@@ -9,8 +9,6 @@
 I like building things end to end — the interface people actually click, the pipeline moving data underneath it, and the model or query that makes it useful. Most of my work so far sits somewhere across those three.
 
 - 🔭 Currently building **[VoxLIT](https://github.com/chanuGX/VoxLIT)**, an interpretability workbench for voice models
-- 🌱 Currently learning backend architecture, containerized deployments, and system design
-- 💬 Ask me about React + TypeScript frontends, FastAPI services, relational schema design, or Kafka streaming
 - 📫 Reach me at **chanupag.23@cse.mrt.ac.lk**
 
 ---
