@@ -41,7 +41,7 @@ I like building things end to end — the interface people actually click, the p
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[VoxLIT](https://github.com/chanuGX/VoxLIT)** | A web-based interpretability workbench for voice and audio models — built the homepage and all five task pages on a shared, reusable layout | React 18, TypeScript, Vite, Tailwind, shadcn/ui, FastAPI, Redis |
+| **[VoxLIT](https://github.com/chanuGX/VoxLIT)** | A web-based interpretability workbench for voice and audio models — built the homepage and all five task pages on a shared, reusable layout | React 18, TypeScript, Vite, Tailwind, FastAPI, Redis |
 | **[FreightWise](https://github.com/chanuGX/FreightWise)** | Full-stack logistics and supply chain platform with rail and road freight integration — I owned the relational database: normalized schema, stored procedures, triggers, views | MySQL, SQL, React, FastAPI |
 | **[Healthcare Monitoring — D2 Data & Intelligence](https://github.com/Healthcare-Monitoring-System/d2-data-intelligence)** | The data service of a real-time patient monitoring platform — a Kafka worker consuming raw vitals, scoring them, and publishing alerts downstream | Python, Apache Kafka, PyTorch, Docker |
 | **[MedBridge-AI](https://github.com/chanuGX/MedBridge-AI)** | Multi-agent healthcare assistant from a 12-hour hackathon — built a three-agent specialist panel and the moderator that reconciles their opinions into one report | Python, CrewAI, Gemini, Streamlit |
