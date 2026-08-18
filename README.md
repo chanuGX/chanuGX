@@ -6,7 +6,7 @@
 
 ---
 
-I like building things end to end — the interface people actually click, the pipeline moving data underneath it, and the model or query that makes it useful. Most of my work so far sits somewhere across those three.
+I like building things end to end: the interface people actually click, the pipeline moving data underneath it, and the model or query that makes it useful. Most of my work so far sits somewhere across those three.
 
 - 🔭 Currently building **[VoxLIT](https://github.com/chanuGX/VoxLIT)**, an interpretability workbench for voice models
 - 📫 Reach me at **chanupag.23@cse.mrt.ac.lk**
@@ -39,17 +39,17 @@ I like building things end to end — the interface people actually click, the p
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[VoxLIT](https://github.com/chanuGX/VoxLIT)** | A web-based interpretability workbench for voice and audio models — built the homepage and all five task pages on a shared, reusable layout | React 18, TypeScript, Vite, Tailwind, FastAPI, Redis |
-| **[FreightWise](https://github.com/chanuGX/FreightWise)** | Full-stack logistics and supply chain platform with rail and road freight integration — I owned the relational database: normalized schema, stored procedures, triggers, views | MySQL, SQL, React, FastAPI |
-| **[Healthcare Monitoring — D2 Data & Intelligence](https://github.com/Healthcare-Monitoring-System/d2-data-intelligence)** | The data service of a real-time patient monitoring platform — a Kafka worker consuming raw vitals, scoring them, and publishing alerts downstream | Python, Apache Kafka, PyTorch, Docker |
-| **[MedBridge-AI](https://github.com/chanuGX/MedBridge-AI)** | Multi-agent healthcare assistant from a 12-hour hackathon — built a three-agent specialist panel and the moderator that reconciles their opinions into one report | Python, CrewAI, Gemini, Streamlit |
+| **[VoxLIT](https://github.com/chanuGX/VoxLIT)** | A web-based interpretability workbench for voice and audio models. I built the homepage and all five task pages on a shared, reusable layout | React 18, TypeScript, Vite, Tailwind, FastAPI, Redis |
+| **[FreightWise](https://github.com/chanuGX/FreightWise)** | Full-stack logistics and supply chain platform with rail and road freight integration. I owned the relational database: normalized schema, stored procedures, triggers, views | MySQL, SQL, React, FastAPI |
+| **[Healthcare Monitoring: D2 Data & Intelligence](https://github.com/Healthcare-Monitoring-System/d2-data-intelligence)** | The data service of a real-time patient monitoring platform: a Kafka worker consuming raw vitals, scoring them, and publishing alerts downstream | Python, Apache Kafka, PyTorch, Docker |
+| **[MedBridge-AI](https://github.com/chanuGX/MedBridge-AI)** | Multi-agent healthcare assistant from a 12-hour hackathon. I built a three-agent specialist panel and the moderator that reconciles their opinions into one report | Python, CrewAI, Gemini, Streamlit |
 | **[Sri Lanka Emigration & Remittances](https://github.com/chanuGX/Sri-Lanka-Emigrant-Remittance-Analysis)** | A 384-month (1994–2025) harmonized dataset on labor emigration and inward remittances, with exploratory analysis and hypothesis testing | pandas, NumPy, SciPy, statsmodels, Jupyter |
 
 ---
 
 ### 📄 Publication
 
-**The Remittance Blueprint: Data-Driven Intelligence for Sri Lanka** — co-authored an analysis of 32 years of Sri Lankan migration and remittance data → [arxiv.org/abs/2606.28190](https://arxiv.org/abs/2606.28190)
+**The Remittance Blueprint: Data-Driven Intelligence for Sri Lanka**. Co-authored an analysis of 32 years of Sri Lankan migration and remittance data → [arxiv.org/abs/2606.28190](https://arxiv.org/abs/2606.28190)
 
 ---
 
