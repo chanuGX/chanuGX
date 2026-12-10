@@ -1,8 +1,17 @@
 ## Chanupa Gurusinghe
 
-Computer Science & Engineering undergraduate at the University of Moratuwa, specializing in Data Science & Engineering.
+```console
+$ whoami
+chanupa  ·  CSE undergraduate @ University of Moratuwa  ·  Data Science & Engineering
 
-I build software end to end: the interface people use, the data pipeline underneath it, and the model or query that makes it useful. Most of my work sits across web development, data engineering and applied machine learning. I recently finished **[VoxLIT](https://github.com/chanuGX/VoxLIT)**, an interpretability workbench for voice and audio models.
+$ ls ~/focus
+web/  data-engineering/  applied-ml/
+
+$ git log --oneline -1 -- projects/
+✓ VoxLIT: interpretability workbench for voice & audio models (shipped)
+```
+
+I build software end to end: the interface people use, the data pipeline underneath it, and the model or query that makes it useful. I like problems where those three layers have to agree with each other.
 
 [LinkedIn](https://www.linkedin.com/in/chanupa-gurusinghe/) · [Email](mailto:chanupag.23@cse.mrt.ac.lk) · [arXiv](https://arxiv.org/abs/2606.28190)
 
@@ -23,9 +32,21 @@ I build software end to end: the interface people use, the data pipeline underne
 
 - **The Remittance Blueprint: Data-Driven Intelligence for Sri Lanka**. Co-author. An analysis of 32 years of Sri Lankan migration and remittance data. [arXiv:2606.28190](https://arxiv.org/abs/2606.28190)
 
-### Tools
+### How the stack fits together
 
-**Languages:** Python, TypeScript, JavaScript, SQL<br>
-**Web:** React, Vite, Tailwind CSS, FastAPI<br>
-**Data & ML:** pandas, NumPy, SciPy, statsmodels, PyTorch, CrewAI<br>
-**Infrastructure:** MySQL, Redis, Apache Kafka, Docker, Git
+```mermaid
+flowchart LR
+  UI["<b>Interface</b><br/>React · Vite<br/>TypeScript<br/>Tailwind"]
+  API["<b>Services</b><br/>FastAPI<br/>Redis"]
+  STREAM["<b>Streams</b><br/>Apache Kafka<br/>Docker"]
+  DATA["<b>Data</b><br/>MySQL · pandas<br/>NumPy · SciPy"]
+  ML["<b>Models</b><br/>PyTorch<br/>CrewAI<br/>statsmodels"]
+
+  UI -->|requests| API
+  API -->|queries| DATA
+  DATA -->|features| ML
+  STREAM -->|events| ML
+  ML -->|predictions| API
+```
+
+<sub>Languages: Python · TypeScript · JavaScript · SQL</sub>
