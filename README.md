@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/chanupa-gurusinghe/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-chanupa--gurusinghe-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:chanupag.23@cse.mrt.ac.lk"><img alt="Email" src="https://img.shields.io/badge/Email-chanupag.23%40cse.mrt.ac.lk-30363d?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cGF0aCBkPSJtMjIgNy0xMCA2TDIgNyIvPjwvc3ZnPg%3D%3D"></a>
-  <a href="https://arxiv.org/abs/2606.28190"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2606.28190-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
+  <a href="https://arxiv.org/search/?searchtype=author&query=Gurusinghe%2C+Chanupa"><img alt="arXiv: 2 papers" src="https://img.shields.io/badge/arXiv-2%20papers-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
 </p>
 
 I build software end to end: the interface people use, the data pipeline underneath it, and the model or query that makes it useful. I like problems where those three layers have to agree with each other. Most recently I shipped **[VoxLIT](https://github.com/chanuGX/VoxLIT)**, an interpretability workbench for voice and audio models.
