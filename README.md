@@ -1,19 +1,16 @@
-## Chanupa Gurusinghe
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Chanupa Gurusinghe · Data Science & Engineering · University of Moratuwa" src="assets/header-light.svg" width="100%">
+</picture>
 
-```console
-$ whoami
-chanupa  ·  CSE undergraduate @ University of Moratuwa  ·  Data Science & Engineering
+<p align="center">
+  <a href="https://www.linkedin.com/in/chanupa-gurusinghe/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-chanupa--gurusinghe-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:chanupag.23@cse.mrt.ac.lk"><img alt="Email" src="https://img.shields.io/badge/Email-chanupag.23%40cse.mrt.ac.lk-30363d?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cGF0aCBkPSJtMjIgNy0xMCA2TDIgNyIvPjwvc3ZnPg%3D%3D"></a>
+  <a href="https://arxiv.org/abs/2606.28190"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2606.28190-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
+</p>
 
-$ ls ~/focus
-web/  data-engineering/  applied-ml/
-
-$ git log --oneline -1 -- projects/
-✓ VoxLIT: interpretability workbench for voice & audio models (shipped)
-```
-
-I build software end to end: the interface people use, the data pipeline underneath it, and the model or query that makes it useful. I like problems where those three layers have to agree with each other.
-
-[LinkedIn](https://www.linkedin.com/in/chanupa-gurusinghe/) · [Email](mailto:chanupag.23@cse.mrt.ac.lk) · [arXiv](https://arxiv.org/abs/2606.28190)
+I build software end to end: the interface people use, the data pipeline underneath it, and the model or query that makes it useful. I like problems where those three layers have to agree with each other. Most recently I shipped **[VoxLIT](https://github.com/chanuGX/VoxLIT)**, an interpretability workbench for voice and audio models.
 
 ### Selected work
 
@@ -32,7 +29,16 @@ I build software end to end: the interface people use, the data pipeline underne
 
 - **The Remittance Blueprint: Data-Driven Intelligence for Sri Lanka**. Co-author. An analysis of 32 years of Sri Lankan migration and remittance data. [arXiv:2606.28190](https://arxiv.org/abs/2606.28190)
 
-### How the stack fits together
+### Toolbox
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Cmysql%2Credis%2Ckafka%2Cdocker%2Cpytorch%2Cgit&theme=dark">
+    <img alt="Python, TypeScript, JavaScript, React, Vite, Tailwind CSS, FastAPI, MySQL, Redis, Kafka, Docker, PyTorch, Git" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Cmysql%2Credis%2Ckafka%2Cdocker%2Cpytorch%2Cgit&theme=light">
+  </picture>
+</p>
+
+How those pieces connect in the systems I build:
 
 ```mermaid
 flowchart LR
@@ -49,4 +55,10 @@ flowchart LR
   ML -->|predictions| API
 ```
 
-<sub>Languages: Python · TypeScript · JavaScript · SQL</sub>
+### Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanuGX/chanuGX/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chanuGX/chanuGX/output/github-snake.svg">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/chanuGX/chanuGX/output/github-snake.svg" width="100%">
+</picture>
