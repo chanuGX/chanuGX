@@ -25,8 +25,9 @@ I build software end to end: the interface people use, the data pipeline underne
 - **[Sri Lanka Emigration & Remittances](https://github.com/chanuGX/Sri-Lanka-Emigrant-Remittance-Analysis)**: Harmonized 384-month dataset (1994–2025) on labor emigration and inward remittances, with exploratory analysis and hypothesis testing.
   <br><sub>pandas · NumPy · SciPy · statsmodels · Jupyter</sub>
 
-### Publication
+### Publications
 
+- **CanopyFormer: Attention-Guided SegFormer for Explainable Forest Cover Segmentation**. Co-author. Supervises transformer attention with the ground-truth forest mask so the model focuses on canopy regions, raising attention–mask overlap about 22× over a vanilla SegFormer-B0. [arXiv:2611.27674](https://arxiv.org/abs/2611.27674)
 - **The Remittance Blueprint: Data-Driven Intelligence for Sri Lanka**. Co-author. An analysis of 32 years of Sri Lankan migration and remittance data. [arXiv:2606.28190](https://arxiv.org/abs/2606.28190)
 
 ### Toolbox
