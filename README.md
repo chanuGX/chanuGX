@@ -37,28 +37,3 @@ I build software end to end: the interface people use, the data pipeline underne
     <img alt="Python, TypeScript, JavaScript, React, Vite, Tailwind CSS, FastAPI, MySQL, Redis, Kafka, Docker, PyTorch, Git" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Cmysql%2Credis%2Ckafka%2Cdocker%2Cpytorch%2Cgit&theme=light">
   </picture>
 </p>
-
-How those pieces connect in the systems I build:
-
-```mermaid
-flowchart LR
-  UI["<b>Interface</b><br/>React · Vite<br/>TypeScript<br/>Tailwind"]
-  API["<b>Services</b><br/>FastAPI<br/>Redis"]
-  STREAM["<b>Streams</b><br/>Apache Kafka<br/>Docker"]
-  DATA["<b>Data</b><br/>MySQL · pandas<br/>NumPy · SciPy"]
-  ML["<b>Models</b><br/>PyTorch<br/>CrewAI<br/>statsmodels"]
-
-  UI -->|requests| API
-  API -->|queries| DATA
-  DATA -->|features| ML
-  STREAM -->|events| ML
-  ML -->|predictions| API
-```
-
-### Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanuGX/chanuGX/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chanuGX/chanuGX/output/github-snake.svg">
-  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/chanuGX/chanuGX/output/github-snake.svg" width="100%">
-</picture>
