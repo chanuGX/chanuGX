@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Chanupa Gurusinghe · Data Science & Engineering · University of Moratuwa" src="assets/header-light.svg" width="100%">
+  <img alt="Chanupa Gurusinghe · Computer Science & Engineering · University of Moratuwa" src="assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
